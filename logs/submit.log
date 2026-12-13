@@ -1,0 +1,562 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T02:30:04+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T02:30:04+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000408 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000408 --output ./derivatives bash './code/run.sh' '.' '000408' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000408/draft/dandiset.yaml?versionId=v9gpBcBiVm5G5QOTx41PPN8IRQaVnoMq'"...
+2026-12-13T02:30:04+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000408 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-o40thn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-lr1nqg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-7z0i2i_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-122qg8l_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-1yoevrs_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-mwwvxg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-81qh22_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-578a6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-AIROF/sub-AIROF_obj-u7ou1v_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-1q7tsgd_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-18mw32i_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-lprsag_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-SIROF/sub-SIROF_obj-11y4w1z_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-lvds5u_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-3pfoo4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-b9ezsh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-xhqsd5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-57wh23_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-281mpl_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-t4d093_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-gan4pb_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-16p7k2g_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-k89anw_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1an2112_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1tz5t9y_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-11z9vc8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1ip2lmq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-129zqti_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1299izi_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-12xtnh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-126gemd_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-12brtpd_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-187p2a4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-15lv5w9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1786r7j_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-16vplkl_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-13nkc2r_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-191tclc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1d2fyoq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1bynq48_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1d19vhx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1f6arkf_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1fwsi2g_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1g6xsjc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1gbx6uv_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1jid5hg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1jjtbaq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1hdp6bg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1krbh9g_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1lzrwn2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1mafwxc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1m8mexe_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1ni8h6s_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1nkyyk1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1nw3dfh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1p45l8b_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1oiku20_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1oi0oy6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1qnaiak_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1tpok9x_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1wpnuce_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1wyibex_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1u9kyv6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1x98mki_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-39wla1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-3f226t_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-4y9k3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-4pgyft_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-8xc7tn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-959qut_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-95fz4a_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-f7gqq5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-h8mknj_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-hpzeez_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-hfqqwy_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-jqe3x8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-hsyoi2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-jtmoc7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-jxnr86_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-l6os0j_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-larlr8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-lgv05h_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-q30aso_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-qlhzn0_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rttnc8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ryv1fc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rwnh90_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-scqduh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-t3x4jn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-tf4gpm_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-tz6jw7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-zsrwv5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ucfbtz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-wrj9o_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-10u3az4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-176kou7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-11sc3za_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-132ecr9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-16kkywp_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-17e9z3d_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1b0c2ro_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1cgrk56_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1h451tq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1hw5d80_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1k8036q_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1mf00ge_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1n22ut5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1nnj5of_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1nnmf9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1ok2ud_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1ojzlf6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1qiksev_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1qxdmog_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1tfn9lt_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1vivbyy_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1vtdexs_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1wunt9f_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1wn7l3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1x8jyya_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-35ppqo_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-2rvhmu_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-38ejpl_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-4zrw10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-5fu10w_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-8hpvdc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-878anx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-7eidtr_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-b8s8dr_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-bdau0y_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-au75ur_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-byi2tl_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-c1bqau_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-c9vujr_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-dsvu71_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-e6qlba_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-emsogx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-esq006_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-eyn39u_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-f5pqvf_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-gg37fv_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-glf7mo_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-gwz7hd_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-hh964y_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-iqyjfk_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ldf584_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-lqghau_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ltlpxj_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-o81f7r_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ogwz6t_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-q66k39_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-qmektw_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rkz1t7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rai8pl_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rm0f3h_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-s4thgn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-rz1j60_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-sgi1an_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-srpatg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ylibh7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-yoetsp_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-w3qlfe_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-10891pg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-12qhguo_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-12631pg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-11rrcn3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-111x3wv_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-12wxosu_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-15zpxcx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-16z78fg_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-180riaw_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-18dxf3q_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1abatq2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-18irtka_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1bmsik6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1cbp6ub_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1cm37sn_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1cv6mhx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1d27524_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1dec91l_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1dj86x3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1dzk1ru_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1hrjpiw_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1ingzdu_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1i38zih_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1n4teum_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1p6y7xr_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1rp2m6l_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1qtm7if_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1s1klt4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1s3e1d6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1sok63j_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1tb0zrj_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1turh6t_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-1wt2kkf_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-6pffqt_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-75mei6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-7z88xc_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-7n7pts_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-87oyc2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-b6z601_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-cnsh2l_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-cmq174_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-f43wpb_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-fozpbj_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-hj2927_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ietdj3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-iq1gs9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-izvb5q_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-l0sebh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-lplclz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-msmdit_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-ngj8cx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-on5exx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-pevyvd_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-qc7xbo_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-sbvru9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-sc8jmh_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-shzbww_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-v3g6ia_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-u77mrq_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-w3qhxz_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-wouo2z_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-w6ib1u_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-y0zaks_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-y79mkx_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-yever0_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000408/sub-RuOx/sub-RuOx_obj-zx0460_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 228)
+Registered 228 of 228 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000408 (--missing-file-content=stream, -J 8) ===
+2026-12-13 02:30:12,985 [    INFO] Validating 228 files
+2026-12-13 02:30:24,585 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,054 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,297 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,486 [    INFO] [1/228] sub-RuOx/sub-RuOx_obj-jtmoc7_ecephys.nwb: OK
+2026-12-13 02:30:25,803 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,837 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,901 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,908 [    INFO] [2/228] sub-RuOx/sub-RuOx_obj-16z78fg_ecephys.nwb: OK
+2026-12-13 02:30:25,931 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:25,990 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:30:26,187 [    INFO] [3/228] sub-RuOx/sub-RuOx_obj-16p7k2g_ecephys.nwb: OK
+2026-12-13 02:30:26,642 [    INFO] [4/228] sub-RuOx/sub-RuOx_obj-1oi0oy6_ecephys.nwb: OK
+2026-12-13 02:30:26,717 [    INFO] [5/228] sub-RuOx/sub-RuOx_obj-1b0c2ro_ecephys.nwb: OK
+2026-12-13 02:30:26,733 [    INFO] [6/228] sub-RuOx/sub-RuOx_obj-1jjtbaq_ecephys.nwb: OK
+2026-12-13 02:30:26,792 [    INFO] [7/228] sub-RuOx/sub-RuOx_obj-959qut_ecephys.nwb: OK
+2026-12-13 02:30:26,860 [    INFO] [8/228] sub-RuOx/sub-RuOx_obj-esq006_ecephys.nwb: OK
+2026-12-13 02:30:28,097 [    INFO] [9/228] sub-RuOx/sub-RuOx_obj-lplclz_ecephys.nwb: OK
+2026-12-13 02:30:28,533 [    INFO] [10/228] sub-RuOx/sub-RuOx_obj-gwz7hd_ecephys.nwb: OK
+2026-12-13 02:30:28,776 [    INFO] [11/228] sub-RuOx/sub-RuOx_obj-shzbww_ecephys.nwb: OK
+2026-12-13 02:30:29,411 [    INFO] [12/228] sub-RuOx/sub-RuOx_obj-emsogx_ecephys.nwb: OK
+2026-12-13 02:30:29,620 [    INFO] [13/228] sub-RuOx/sub-RuOx_obj-on5exx_ecephys.nwb: OK
+2026-12-13 02:30:30,017 [    INFO] [14/228] sub-RuOx/sub-RuOx_obj-1dec91l_ecephys.nwb: OK
+2026-12-13 02:30:30,018 [    INFO] [15/228] sub-RuOx/sub-RuOx_obj-1wt2kkf_ecephys.nwb: OK
+2026-12-13 02:30:30,079 [    INFO] [16/228] sub-RuOx/sub-RuOx_obj-rz1j60_ecephys.nwb: OK
+2026-12-13 02:30:30,739 [    INFO] [17/228] sub-RuOx/sub-RuOx_obj-126gemd_ecephys.nwb: OK
+2026-12-13 02:30:31,335 [    INFO] [18/228] sub-RuOx/sub-RuOx_obj-hh964y_ecephys.nwb: OK
+2026-12-13 02:30:31,697 [    INFO] [19/228] sub-RuOx/sub-RuOx_obj-y0zaks_ecephys.nwb: OK
+2026-12-13 02:30:32,014 [    INFO] [20/228] sub-RuOx/sub-RuOx_obj-1rp2m6l_ecephys.nwb: OK
+2026-12-13 02:30:32,316 [    INFO] [21/228] sub-RuOx/sub-RuOx_obj-ldf584_ecephys.nwb: OK
+2026-12-13 02:30:32,669 [    INFO] [22/228] sub-RuOx/sub-RuOx_obj-1mf00ge_ecephys.nwb: OK
+2026-12-13 02:30:33,040 [    INFO] [23/228] sub-RuOx/sub-RuOx_obj-1krbh9g_ecephys.nwb: OK
+2026-12-13 02:30:33,060 [    INFO] [24/228] sub-RuOx/sub-RuOx_obj-s4thgn_ecephys.nwb: OK
+2026-12-13 02:30:33,426 [    INFO] [25/228] sub-RuOx/sub-RuOx_obj-1f6arkf_ecephys.nwb: OK
+2026-12-13 02:30:34,128 [    INFO] [26/228] sub-RuOx/sub-RuOx_obj-u77mrq_ecephys.nwb: OK
+2026-12-13 02:30:34,433 [    INFO] [27/228] sub-RuOx/sub-RuOx_obj-8hpvdc_ecephys.nwb: OK
+2026-12-13 02:30:34,658 [    INFO] [28/228] sub-RuOx/sub-RuOx_obj-c9vujr_ecephys.nwb: OK
+2026-12-13 02:30:35,167 [    INFO] [29/228] sub-RuOx/sub-RuOx_obj-1fwsi2g_ecephys.nwb: OK
+2026-12-13 02:30:35,422 [    INFO] [30/228] sub-RuOx/sub-RuOx_obj-1s3e1d6_ecephys.nwb: OK
+2026-12-13 02:30:35,721 [    INFO] [31/228] sub-RuOx/sub-RuOx_obj-1tz5t9y_ecephys.nwb: OK
+2026-12-13 02:30:35,906 [    INFO] [32/228] sub-RuOx/sub-RuOx_obj-qc7xbo_ecephys.nwb: OK
+2026-12-13 02:30:36,274 [    INFO] [33/228] sub-RuOx/sub-RuOx_obj-q30aso_ecephys.nwb: OK
+2026-12-13 02:30:36,896 [    INFO] [34/228] sub-RuOx/sub-RuOx_obj-7eidtr_ecephys.nwb: OK
+2026-12-13 02:30:37,167 [    INFO] [35/228] sub-RuOx/sub-RuOx_obj-rkz1t7_ecephys.nwb: OK
+2026-12-13 02:30:37,439 [    INFO] [36/228] sub-RuOx/sub-RuOx_obj-msmdit_ecephys.nwb: OK
+2026-12-13 02:30:37,990 [    INFO] [37/228] sub-RuOx/sub-RuOx_obj-1qiksev_ecephys.nwb: OK
+2026-12-13 02:30:38,408 [    INFO] [38/228] sub-RuOx/sub-RuOx_obj-1nkyyk1_ecephys.nwb: OK
+2026-12-13 02:30:38,551 [    INFO] [39/228] sub-RuOx/sub-RuOx_obj-ltlpxj_ecephys.nwb: OK
+2026-12-13 02:30:38,700 [    INFO] [40/228] sub-RuOx/sub-RuOx_obj-12wxosu_ecephys.nwb: OK
+2026-12-13 02:30:39,049 [    INFO] [41/228] sub-RuOx/sub-RuOx_obj-y79mkx_ecephys.nwb: OK
+2026-12-13 02:30:39,644 [    INFO] [42/228] sub-RuOx/sub-RuOx_obj-1turh6t_ecephys.nwb: OK
+2026-12-13 02:30:39,964 [    INFO] [43/228] sub-RuOx/sub-RuOx_obj-k89anw_ecephys.nwb: OK
+2026-12-13 02:30:40,215 [    INFO] [44/228] sub-RuOx/sub-RuOx_obj-1x8jyya_ecephys.nwb: OK
+2026-12-13 02:30:40,654 [    INFO] [45/228] sub-RuOx/sub-RuOx_obj-1wpnuce_ecephys.nwb: OK
+2026-12-13 02:30:41,244 [    INFO] [46/228] sub-RuOx/sub-RuOx_obj-5fu10w_ecephys.nwb: OK
+2026-12-13 02:30:41,399 [    INFO] [47/228] sub-RuOx/sub-RuOx_obj-1786r7j_ecephys.nwb: OK
+2026-12-13 02:30:41,486 [    INFO] [48/228] sub-RuOx/sub-RuOx_obj-scqduh_ecephys.nwb: OK
+2026-12-13 02:30:41,798 [    INFO] [49/228] sub-RuOx/sub-RuOx_obj-281mpl_ecephys.nwb: OK
+2026-12-13 02:30:42,428 [    INFO] [50/228] sub-RuOx/sub-RuOx_obj-t3x4jn_ecephys.nwb: OK
+2026-12-13 02:30:42,741 [    INFO] [51/228] sub-RuOx/sub-RuOx_ecephys.nwb: OK
+2026-12-13 02:30:42,942 [    INFO] [52/228] sub-RuOx/sub-RuOx_obj-w3qlfe_ecephys.nwb: OK
+2026-12-13 02:30:43,362 [    INFO] [53/228] sub-RuOx/sub-RuOx_obj-1d27524_ecephys.nwb: OK
+2026-12-13 02:30:43,919 [    INFO] [54/228] sub-RuOx/sub-RuOx_obj-b9ezsh_ecephys.nwb: OK
+2026-12-13 02:30:44,317 [    INFO] [55/228] sub-RuOx/sub-RuOx_obj-o81f7r_ecephys.nwb: OK
+2026-12-13 02:30:44,429 [    INFO] [56/228] sub-RuOx/sub-RuOx_obj-b8s8dr_ecephys.nwb: OK
+2026-12-13 02:30:44,581 [    INFO] [57/228] sub-RuOx/sub-RuOx_obj-lvds5u_ecephys.nwb: OK
+2026-12-13 02:30:45,010 [    INFO] [58/228] sub-RuOx/sub-RuOx_obj-ryv1fc_ecephys.nwb: OK
+2026-12-13 02:30:45,608 [    INFO] [59/228] sub-RuOx/sub-RuOx_obj-yever0_ecephys.nwb: OK
+2026-12-13 02:30:45,749 [    INFO] [60/228] sub-RuOx/sub-RuOx_obj-1sok63j_ecephys.nwb: OK
+2026-12-13 02:30:46,172 [    INFO] [61/228] sub-RuOx/sub-RuOx_obj-f5pqvf_ecephys.nwb: OK
+2026-12-13 02:30:46,600 [    INFO] [62/228] sub-RuOx/sub-RuOx_obj-1s1klt4_ecephys.nwb: OK
+2026-12-13 02:30:46,976 [    INFO] [63/228] sub-RuOx/sub-RuOx_obj-1g6xsjc_ecephys.nwb: OK
+2026-12-13 02:30:47,362 [    INFO] [64/228] sub-RuOx/sub-RuOx_obj-izvb5q_ecephys.nwb: OK
+2026-12-13 02:30:47,515 [    INFO] [65/228] sub-RuOx/sub-RuOx_obj-1gbx6uv_ecephys.nwb: OK
+2026-12-13 02:30:47,807 [    INFO] [66/228] sub-RuOx/sub-RuOx_obj-1299izi_ecephys.nwb: OK
+2026-12-13 02:30:48,342 [    INFO] [67/228] sub-RuOx/sub-RuOx_obj-hj2927_ecephys.nwb: OK
+2026-12-13 02:30:48,608 [    INFO] [68/228] sub-RuOx/sub-RuOx_obj-ucfbtz_ecephys.nwb: OK
+2026-12-13 02:30:48,865 [    INFO] [69/228] sub-RuOx/sub-RuOx_obj-1bynq48_ecephys.nwb: OK
+2026-12-13 02:30:49,510 [    INFO] [70/228] sub-RuOx/sub-RuOx_obj-h8mknj_ecephys.nwb: OK
+2026-12-13 02:30:49,785 [    INFO] [71/228] sub-RuOx/sub-RuOx_obj-1i38zih_ecephys.nwb: OK
+2026-12-13 02:30:50,036 [    INFO] [72/228] sub-RuOx/sub-RuOx_obj-18irtka_ecephys.nwb: OK
+2026-12-13 02:30:50,260 [    INFO] [73/228] sub-RuOx/sub-RuOx_obj-129zqti_ecephys.nwb: OK
+2026-12-13 02:30:50,562 [    INFO] [74/228] sub-RuOx/sub-RuOx_obj-180riaw_ecephys.nwb: OK
+2026-12-13 02:30:50,936 [    INFO] [75/228] sub-RuOx/sub-RuOx_obj-1jid5hg_ecephys.nwb: OK
+2026-12-13 02:30:51,505 [    INFO] [76/228] sub-RuOx/sub-RuOx_obj-ngj8cx_ecephys.nwb: OK
+2026-12-13 02:30:51,632 [    INFO] [77/228] sub-RuOx/sub-RuOx_obj-qmektw_ecephys.nwb: OK
+2026-12-13 02:30:52,282 [    INFO] [78/228] sub-RuOx/sub-RuOx_obj-ylibh7_ecephys.nwb: OK
+2026-12-13 02:30:52,674 [    INFO] [79/228] sub-RuOx/sub-RuOx_obj-qlhzn0_ecephys.nwb: OK
+2026-12-13 02:30:52,778 [    INFO] [80/228] sub-RuOx/sub-RuOx_obj-1vivbyy_ecephys.nwb: OK
+2026-12-13 02:30:52,957 [    INFO] [81/228] sub-RuOx/sub-RuOx_obj-rwnh90_ecephys.nwb: OK
+2026-12-13 02:30:53,361 [    INFO] [82/228] sub-RuOx/sub-RuOx_obj-1lzrwn2_ecephys.nwb: OK
+2026-12-13 02:30:53,728 [    INFO] [83/228] sub-RuOx/sub-RuOx_obj-yoetsp_ecephys.nwb: OK
+2026-12-13 02:30:54,195 [    INFO] [84/228] sub-RuOx/sub-RuOx_obj-tz6jw7_ecephys.nwb: OK
+2026-12-13 02:30:54,711 [    INFO] [85/228] sub-RuOx/sub-RuOx_obj-ietdj3_ecephys.nwb: OK
+2026-12-13 02:30:54,881 [    INFO] [86/228] sub-RuOx/sub-RuOx_obj-12631pg_ecephys.nwb: OK
+2026-12-13 02:30:55,470 [    INFO] [87/228] sub-RuOx/sub-RuOx_obj-12xtnh_ecephys.nwb: OK
+2026-12-13 02:30:55,529 [    INFO] [88/228] sub-RuOx/sub-RuOx_obj-wrj9o_ecephys.nwb: OK
+2026-12-13 02:30:55,848 [    INFO] [89/228] sub-RuOx/sub-RuOx_obj-jqe3x8_ecephys.nwb: OK
+2026-12-13 02:30:56,063 [    INFO] [90/228] sub-RuOx/sub-RuOx_obj-xhqsd5_ecephys.nwb: OK
+2026-12-13 02:30:56,433 [    INFO] [91/228] sub-RuOx/sub-RuOx_obj-1abatq2_ecephys.nwb: OK
+2026-12-13 02:30:56,895 [    INFO] [92/228] sub-RuOx/sub-RuOx_obj-176kou7_ecephys.nwb: OK
+2026-12-13 02:30:57,674 [    INFO] [93/228] sub-RuOx/sub-RuOx_obj-3f226t_ecephys.nwb: OK
+2026-12-13 02:30:57,757 [    INFO] [94/228] sub-RuOx/sub-RuOx_obj-rttnc8_ecephys.nwb: OK
+2026-12-13 02:30:58,173 [    INFO] [95/228] sub-RuOx/sub-RuOx_obj-1cgrk56_ecephys.nwb: OK
+2026-12-13 02:30:58,412 [    INFO] [96/228] sub-RuOx/sub-RuOx_obj-au75ur_ecephys.nwb: OK
+2026-12-13 02:30:58,706 [    INFO] [97/228] sub-RuOx/sub-RuOx_obj-iqyjfk_ecephys.nwb: OK
+2026-12-13 02:30:59,059 [    INFO] [98/228] sub-RuOx/sub-RuOx_obj-1wunt9f_ecephys.nwb: OK
+2026-12-13 02:30:59,316 [    INFO] [99/228] sub-RuOx/sub-RuOx_obj-fozpbj_ecephys.nwb: OK
+2026-12-13 02:30:59,694 [    INFO] [100/228] sub-RuOx/sub-RuOx_obj-191tclc_ecephys.nwb: OK
+2026-12-13 02:31:00,732 [    INFO] [101/228] sub-RuOx/sub-RuOx_obj-1dzk1ru_ecephys.nwb: OK
+2026-12-13 02:31:00,864 [    INFO] [102/228] sub-RuOx/sub-RuOx_obj-11z9vc8_ecephys.nwb: OK
+2026-12-13 02:31:01,110 [    INFO] [103/228] sub-RuOx/sub-RuOx_obj-15lv5w9_ecephys.nwb: OK
+2026-12-13 02:31:01,296 [    INFO] [104/228] sub-RuOx/sub-RuOx_obj-16vplkl_ecephys.nwb: OK
+2026-12-13 02:31:01,375 [    INFO] [105/228] sub-RuOx/sub-RuOx_obj-1ni8h6s_ecephys.nwb: OK
+2026-12-13 02:31:01,883 [    INFO] [106/228] sub-RuOx/sub-RuOx_obj-dsvu71_ecephys.nwb: OK
+2026-12-13 02:31:02,124 [    INFO] [107/228] sub-RuOx/sub-RuOx_obj-15zpxcx_ecephys.nwb: OK
+2026-12-13 02:31:02,516 [    INFO] [108/228] sub-RuOx/sub-RuOx_obj-10891pg_ecephys.nwb: OK
+2026-12-13 02:31:03,421 [    INFO] [109/228] sub-RuOx/sub-RuOx_obj-cnsh2l_ecephys.nwb: OK
+2026-12-13 02:31:03,598 [    INFO] [110/228] sub-RuOx/sub-RuOx_obj-rm0f3h_ecephys.nwb: OK
+2026-12-13 02:31:03,831 [    INFO] [111/228] sub-RuOx/sub-RuOx_obj-w3qhxz_ecephys.nwb: OK
+2026-12-13 02:31:04,034 [    INFO] [112/228] sub-RuOx/sub-RuOx_obj-1x98mki_ecephys.nwb: OK
+2026-12-13 02:31:04,460 [    INFO] [113/228] sub-RuOx/sub-RuOx_obj-e6qlba_ecephys.nwb: OK
+2026-12-13 02:31:04,772 [    INFO] [114/228] sub-RuOx/sub-RuOx_obj-zx0460_ecephys.nwb: OK
+2026-12-13 02:31:04,896 [    INFO] [115/228] sub-RuOx/sub-RuOx_obj-1tpok9x_ecephys.nwb: OK
+2026-12-13 02:31:05,311 [    INFO] [116/228] sub-RuOx/sub-RuOx_obj-t4d093_ecephys.nwb: OK
+2026-12-13 02:31:06,175 [    INFO] [117/228] sub-RuOx/sub-RuOx_obj-39wla1_ecephys.nwb: OK
+2026-12-13 02:31:06,428 [    INFO] [118/228] sub-RuOx/sub-RuOx_obj-jxnr86_ecephys.nwb: OK
+2026-12-13 02:31:06,643 [    INFO] [119/228] sub-RuOx/sub-RuOx_obj-sc8jmh_ecephys.nwb: OK
+2026-12-13 02:31:06,848 [    INFO] [120/228] sub-RuOx/sub-RuOx_obj-1d19vhx_ecephys.nwb: OK
+2026-12-13 02:31:07,228 [    INFO] [121/228] sub-RuOx/sub-RuOx_obj-srpatg_ecephys.nwb: OK
+2026-12-13 02:31:07,661 [    INFO] [122/228] sub-RuOx/sub-RuOx_obj-1ip2lmq_ecephys.nwb: OK
+2026-12-13 02:31:07,730 [    INFO] [123/228] sub-RuOx/sub-RuOx_obj-lgv05h_ecephys.nwb: OK
+2026-12-13 02:31:08,068 [    INFO] [124/228] sub-RuOx/sub-RuOx_obj-35ppqo_ecephys.nwb: OK
+2026-12-13 02:31:08,887 [    INFO] [125/228] sub-RuOx/sub-RuOx_obj-ogwz6t_ecephys.nwb: OK
+2026-12-13 02:31:09,216 [    INFO] [126/228] sub-RuOx/sub-RuOx_obj-1n4teum_ecephys.nwb: OK
+2026-12-13 02:31:09,411 [    INFO] [127/228] sub-RuOx/sub-RuOx_obj-sgi1an_ecephys.nwb: OK
+2026-12-13 02:31:09,503 [    INFO] [128/228] sub-RuOx/sub-RuOx_obj-1vtdexs_ecephys.nwb: OK
+2026-12-13 02:31:09,900 [    INFO] [129/228] sub-RuOx/sub-RuOx_obj-4pgyft_ecephys.nwb: OK
+2026-12-13 02:31:10,442 [    INFO] [130/228] sub-RuOx/sub-RuOx_obj-1ingzdu_ecephys.nwb: OK
+2026-12-13 02:31:10,658 [    INFO] [131/228] sub-RuOx/sub-RuOx_obj-zsrwv5_ecephys.nwb: OK
+2026-12-13 02:31:10,838 [    INFO] [132/228] sub-RuOx/sub-RuOx_obj-sbvru9_ecephys.nwb: OK
+2026-12-13 02:31:11,711 [    INFO] [133/228] sub-RuOx/sub-RuOx_obj-1qnaiak_ecephys.nwb: OK
+2026-12-13 02:31:11,966 [    INFO] [134/228] sub-RuOx/sub-RuOx_obj-1p45l8b_ecephys.nwb: OK
+2026-12-13 02:31:12,127 [    INFO] [135/228] sub-RuOx/sub-RuOx_obj-4zrw10_ecephys.nwb: OK
+2026-12-13 02:31:12,317 [    INFO] [136/228] sub-RuOx/sub-RuOx_obj-1wyibex_ecephys.nwb: OK
+2026-12-13 02:31:12,733 [    INFO] [137/228] sub-RuOx/sub-RuOx_obj-lqghau_ecephys.nwb: OK
+2026-12-13 02:31:13,247 [    INFO] [138/228] sub-RuOx/sub-RuOx_obj-1m8mexe_ecephys.nwb: OK
+2026-12-13 02:31:13,438 [    INFO] [139/228] sub-RuOx/sub-RuOx_obj-1ojzlf6_ecephys.nwb: OK
+2026-12-13 02:31:13,671 [    INFO] [140/228] sub-RuOx/sub-RuOx_obj-18dxf3q_ecephys.nwb: OK
+2026-12-13 02:31:14,474 [    INFO] [141/228] sub-RuOx/sub-RuOx_obj-12brtpd_ecephys.nwb: OK
+2026-12-13 02:31:14,767 [    INFO] [142/228] sub-RuOx/sub-RuOx_obj-1u9kyv6_ecephys.nwb: OK
+2026-12-13 02:31:14,875 [    INFO] [143/228] sub-RuOx/sub-RuOx_obj-13nkc2r_ecephys.nwb: OK
+2026-12-13 02:31:15,145 [    INFO] [144/228] sub-RuOx/sub-RuOx_obj-132ecr9_ecephys.nwb: OK
+2026-12-13 02:31:15,523 [    INFO] [145/228] sub-RuOx/sub-RuOx_obj-878anx_ecephys.nwb: OK
+2026-12-13 02:31:16,063 [    INFO] [146/228] sub-RuOx/sub-RuOx_obj-f43wpb_ecephys.nwb: OK
+2026-12-13 02:31:16,158 [    INFO] [147/228] sub-RuOx/sub-RuOx_obj-hfqqwy_ecephys.nwb: OK
+2026-12-13 02:31:16,475 [    INFO] [148/228] sub-RuOx/sub-RuOx_obj-l0sebh_ecephys.nwb: OK
+2026-12-13 02:31:17,328 [    INFO] [149/228] sub-RuOx/sub-RuOx_obj-gan4pb_ecephys.nwb: OK
+2026-12-13 02:31:17,525 [    INFO] [150/228] sub-RuOx/sub-RuOx_obj-1mafwxc_ecephys.nwb: OK
+2026-12-13 02:31:17,631 [    INFO] [151/228] sub-RuOx/sub-RuOx_obj-12qhguo_ecephys.nwb: OK
+2026-12-13 02:31:17,970 [    INFO] [152/228] sub-RuOx/sub-RuOx_obj-4y9k3_ecephys.nwb: OK
+2026-12-13 02:31:18,147 [    INFO] [153/228] sub-RuOx/sub-RuOx_obj-1cm37sn_ecephys.nwb: OK
+2026-12-13 02:31:18,729 [    INFO] [154/228] sub-RuOx/sub-RuOx_obj-1ok2ud_ecephys.nwb: OK
+2026-12-13 02:31:18,933 [    INFO] [155/228] sub-RuOx/sub-RuOx_obj-w6ib1u_ecephys.nwb: OK
+2026-12-13 02:31:19,285 [    INFO] [156/228] sub-RuOx/sub-RuOx_obj-1wn7l3_ecephys.nwb: OK
+2026-12-13 02:31:20,066 [    INFO] [157/228] sub-RuOx/sub-RuOx_obj-pevyvd_ecephys.nwb: OK
+2026-12-13 02:31:20,274 [    INFO] [158/228] sub-RuOx/sub-RuOx_obj-b6z601_ecephys.nwb: OK
+2026-12-13 02:31:20,386 [    INFO] [159/228] sub-RuOx/sub-RuOx_obj-bdau0y_ecephys.nwb: OK
+2026-12-13 02:31:20,730 [    INFO] [160/228] sub-RuOx/sub-RuOx_obj-l6os0j_ecephys.nwb: OK
+2026-12-13 02:31:20,877 [    INFO] [161/228] sub-RuOx/sub-RuOx_obj-111x3wv_ecephys.nwb: OK
+2026-12-13 02:31:21,371 [    INFO] [162/228] sub-RuOx/sub-RuOx_obj-1an2112_ecephys.nwb: OK
+2026-12-13 02:31:21,814 [    INFO] [163/228] sub-RuOx/sub-RuOx_obj-7z88xc_ecephys.nwb: OK
+2026-12-13 02:31:22,071 [    INFO] [164/228] sub-RuOx/sub-RuOx_obj-17e9z3d_ecephys.nwb: OK
+2026-12-13 02:31:22,841 [    INFO] [165/228] sub-RuOx/sub-RuOx_obj-1oiku20_ecephys.nwb: OK
+2026-12-13 02:31:23,146 [    INFO] [166/228] sub-RuOx/sub-RuOx_obj-38ejpl_ecephys.nwb: OK
+2026-12-13 02:31:23,192 [    INFO] [167/228] sub-RuOx/sub-RuOx_obj-1hw5d80_ecephys.nwb: OK
+2026-12-13 02:31:23,402 [    INFO] [168/228] sub-RuOx/sub-RuOx_obj-2rvhmu_ecephys.nwb: OK
+2026-12-13 02:31:23,533 [    INFO] [169/228] sub-RuOx/sub-RuOx_obj-1qxdmog_ecephys.nwb: OK
+2026-12-13 02:31:24,038 [    INFO] [170/228] sub-RuOx/sub-RuOx_obj-11sc3za_ecephys.nwb: OK
+2026-12-13 02:31:24,607 [    INFO] [171/228] sub-RuOx/sub-RuOx_obj-3pfoo4_ecephys.nwb: OK
+2026-12-13 02:31:24,986 [    INFO] [172/228] sub-RuOx/sub-RuOx_obj-iq1gs9_ecephys.nwb: OK
+2026-12-13 02:31:25,529 [    INFO] [173/228] sub-RuOx/sub-RuOx_obj-1h451tq_ecephys.nwb: OK
+2026-12-13 02:31:25,982 [    INFO] [174/228] sub-RuOx/sub-RuOx_obj-1bmsik6_ecephys.nwb: OK
+2026-12-13 02:31:26,099 [    INFO] [175/228] sub-RuOx/sub-RuOx_obj-16kkywp_ecephys.nwb: OK
+2026-12-13 02:31:26,304 [    INFO] [176/228] sub-RuOx/sub-RuOx_obj-1hrjpiw_ecephys.nwb: OK
+2026-12-13 02:31:26,448 [    INFO] [177/228] sub-RuOx/sub-RuOx_obj-f7gqq5_ecephys.nwb: OK
+2026-12-13 02:31:26,701 [    INFO] [178/228] sub-RuOx/sub-RuOx_obj-tf4gpm_ecephys.nwb: OK
+2026-12-13 02:31:27,382 [    INFO] [179/228] sub-RuOx/sub-RuOx_obj-1hdp6bg_ecephys.nwb: OK
+2026-12-13 02:31:27,880 [    INFO] [180/228] sub-RuOx/sub-RuOx_obj-1dj86x3_ecephys.nwb: OK
+2026-12-13 02:31:28,169 [    INFO] [181/228] sub-RuOx/sub-RuOx_obj-6pffqt_ecephys.nwb: OK
+2026-12-13 02:31:28,702 [    INFO] [182/228] sub-RuOx/sub-RuOx_obj-1nw3dfh_ecephys.nwb: OK
+2026-12-13 02:31:28,909 [    INFO] [183/228] sub-RuOx/sub-RuOx_obj-1qtm7if_ecephys.nwb: OK
+2026-12-13 02:31:29,037 [    INFO] [184/228] sub-RuOx/sub-RuOx_obj-1cv6mhx_ecephys.nwb: OK
+2026-12-13 02:31:29,358 [    INFO] [185/228] sub-RuOx/sub-RuOx_obj-8xc7tn_ecephys.nwb: OK
+2026-12-13 02:31:29,369 [    INFO] [186/228] sub-RuOx/sub-RuOx_obj-1k8036q_ecephys.nwb: OK
+2026-12-13 02:31:30,150 [    INFO] [187/228] sub-RuOx/sub-RuOx_obj-1nnj5of_ecephys.nwb: OK
+2026-12-13 02:31:30,659 [    INFO] [188/228] sub-RuOx/sub-RuOx_obj-1p6y7xr_ecephys.nwb: OK
+2026-12-13 02:31:30,846 [    INFO] [189/228] sub-RuOx/sub-RuOx_obj-glf7mo_ecephys.nwb: OK
+2026-12-13 02:31:31,395 [    INFO] [190/228] sub-RuOx/sub-RuOx_obj-v3g6ia_ecephys.nwb: OK
+2026-12-13 02:31:31,474 [    INFO] [191/228] sub-RuOx/sub-RuOx_obj-57wh23_ecephys.nwb: OK
+2026-12-13 02:31:31,794 [    INFO] [192/228] sub-RuOx/sub-RuOx_obj-1tb0zrj_ecephys.nwb: OK
+2026-12-13 02:31:32,092 [    INFO] [193/228] sub-RuOx/sub-RuOx_obj-1nnmf9_ecephys.nwb: OK
+2026-12-13 02:31:32,093 [    INFO] [194/228] sub-RuOx/sub-RuOx_obj-1tfn9lt_ecephys.nwb: OK
+2026-12-13 02:31:32,715 [    INFO] [195/228] sub-RuOx/sub-RuOx_obj-rai8pl_ecephys.nwb: OK
+2026-12-13 02:31:33,327 [    INFO] [196/228] sub-RuOx/sub-RuOx_obj-95fz4a_ecephys.nwb: OK
+2026-12-13 02:31:33,423 [    INFO] [197/228] sub-RuOx/sub-RuOx_obj-eyn39u_ecephys.nwb: OK
+2026-12-13 02:31:34,122 [    INFO] [198/228] sub-RuOx/sub-RuOx_obj-q66k39_ecephys.nwb: OK
+2026-12-13 02:31:34,226 [    INFO] [199/228] sub-RuOx/sub-RuOx_obj-10u3az4_ecephys.nwb: OK
+2026-12-13 02:31:34,633 [    INFO] [200/228] sub-RuOx/sub-RuOx_obj-75mei6_ecephys.nwb: OK
+2026-12-13 02:31:34,756 [    INFO] [201/228] sub-RuOx/sub-RuOx_obj-1d2fyoq_ecephys.nwb: OK
+2026-12-13 02:31:34,801 [    INFO] [202/228] sub-RuOx/sub-RuOx_obj-11rrcn3_ecephys.nwb: OK
+2026-12-13 02:31:35,393 [    INFO] [203/228] sub-RuOx/sub-RuOx_obj-87oyc2_ecephys.nwb: OK
+2026-12-13 02:31:36,010 [    INFO] [204/228] sub-RuOx/sub-RuOx_obj-byi2tl_ecephys.nwb: OK
+2026-12-13 02:31:36,248 [    INFO] [205/228] sub-RuOx/sub-RuOx_obj-7n7pts_ecephys.nwb: OK
+2026-12-13 02:31:36,699 [    INFO] [206/228] sub-RuOx/sub-RuOx_obj-1n22ut5_ecephys.nwb: OK
+2026-12-13 02:31:36,977 [    INFO] [207/228] sub-RuOx/sub-RuOx_obj-hpzeez_ecephys.nwb: OK
+2026-12-13 02:31:37,449 [    INFO] [208/228] sub-RuOx/sub-RuOx_obj-hsyoi2_ecephys.nwb: OK
+2026-12-13 02:31:37,598 [    INFO] [209/228] sub-RuOx/sub-RuOx_obj-c1bqau_ecephys.nwb: OK
+2026-12-13 02:31:37,906 [    INFO] [210/228] sub-RuOx/sub-RuOx_obj-cmq174_ecephys.nwb: OK
+2026-12-13 02:31:38,071 [    INFO] [211/228] sub-RuOx/sub-RuOx_obj-wouo2z_ecephys.nwb: OK
+2026-12-13 02:31:38,662 [    INFO] [212/228] sub-RuOx/sub-RuOx_obj-gg37fv_ecephys.nwb: OK
+2026-12-13 02:31:39,058 [    INFO] [213/228] sub-RuOx/sub-RuOx_obj-187p2a4_ecephys.nwb: OK
+2026-12-13 02:31:39,378 [    INFO] [214/228] sub-RuOx/sub-RuOx_obj-larlr8_ecephys.nwb: OK
+2026-12-13 02:31:39,833 [    INFO] [215/228] sub-RuOx/sub-RuOx_obj-1cbp6ub_ecephys.nwb: OK
+2026-12-13 02:31:40,228 [    INFO] [216/228] sub-AIROF/sub-AIROF_obj-578a6_ecephys.nwb: OK
+2026-12-13 02:31:40,335 [    INFO] [217/228] sub-AIROF/sub-AIROF_obj-u7ou1v_ecephys.nwb: OK
+2026-12-13 02:31:40,699 [    INFO] [218/228] sub-AIROF/sub-AIROF_obj-7z0i2i_ecephys.nwb: OK
+2026-12-13 02:31:40,869 [    INFO] [219/228] sub-AIROF/sub-AIROF_obj-1yoevrs_ecephys.nwb: OK
+2026-12-13 02:31:41,319 [    INFO] [220/228] sub-AIROF/sub-AIROF_obj-122qg8l_ecephys.nwb: OK
+2026-12-13 02:31:41,844 [    INFO] [221/228] sub-AIROF/sub-AIROF_obj-o40thn_ecephys.nwb: OK
+2026-12-13 02:31:42,212 [    INFO] [222/228] sub-AIROF/sub-AIROF_obj-lr1nqg_ecephys.nwb: OK
+2026-12-13 02:31:42,477 [    INFO] [223/228] sub-SIROF/sub-SIROF_obj-1q7tsgd_ecephys.nwb: OK
+2026-12-13 02:31:42,958 [    INFO] [224/228] sub-SIROF/sub-SIROF_obj-81qh22_ecephys.nwb: OK
+2026-12-13 02:31:43,124 [    INFO] [225/228] sub-SIROF/sub-SIROF_obj-lprsag_ecephys.nwb: OK
+2026-12-13 02:31:43,273 [    INFO] [226/228] sub-SIROF/sub-SIROF_obj-mwwvxg_ecephys.nwb: OK
+2026-12-13 02:31:43,502 [    INFO] [227/228] sub-SIROF/sub-SIROF_obj-11y4w1z_ecephys.nwb: OK
+2026-12-13 02:31:43,943 [    INFO] [228/228] sub-SIROF/sub-SIROF_obj-18mw32i_ecephys.nwb: OK
+2026-12-13 02:31:45,104 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 228
+By severity:
+  INFO: 228
+By validator:
+  dandi: 228
+By standard:
+  DANDI-LAYOUT: 228
+2026-12-13 02:31:45,105 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.30.10Z-4169.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-13 02:31:45,823 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.31.45Z-54096.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000408/000408/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000408/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T02:31:47+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000408 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000408 --output ./derivatives bash './code/run.sh' '.' '000408' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000408/draft/dandiset.yaml?versionId=v9gpBcBiVm5G5QOTx41PPN8IRQaVnoMq'
+Log files location: ./logs/duct_
+Wall Clock Time: 103.080 sec
+Memory Peak Usage (RSS): 2.1 GB
+Memory Average Usage (RSS): 1.8 GB
+Virtual Memory Peak Usage (VSZ): 2.2 TB
+Virtual Memory Average Usage (VSZ): 515.6 GB
+Memory Peak Percentage: 12.00%
+Memory Average Percentage: 9.73%
+CPU Peak Usage: 448.90%
+Average CPU Usage: 220.60%
+
