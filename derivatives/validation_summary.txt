@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 228
+By severity:
+  INFO: 228
+By validator:
+  dandi: 228
+By standard:
+  DANDI-LAYOUT: 228
