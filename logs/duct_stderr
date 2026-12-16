@@ -1,0 +1,257 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-16 02:41:04,713 [    INFO] Validating 228 files
+2026-12-16 02:41:17,414 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:17,583 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:17,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:17,755 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:18,139 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:18,288 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:18,288 [    INFO] [1/228] sub-RuOx/sub-RuOx_obj-jtmoc7_ecephys.nwb: OK
+2026-12-16 02:41:18,423 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:18,522 [    INFO] [2/228] sub-RuOx/sub-RuOx_obj-16p7k2g_ecephys.nwb: OK
+2026-12-16 02:41:18,614 [    INFO] [3/228] sub-RuOx/sub-RuOx_obj-16z78fg_ecephys.nwb: OK
+2026-12-16 02:41:18,704 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-16 02:41:18,759 [    INFO] [4/228] sub-RuOx/sub-RuOx_obj-959qut_ecephys.nwb: OK
+2026-12-16 02:41:19,029 [    INFO] [5/228] sub-RuOx/sub-RuOx_obj-1oi0oy6_ecephys.nwb: OK
+2026-12-16 02:41:19,190 [    INFO] [6/228] sub-RuOx/sub-RuOx_obj-1jjtbaq_ecephys.nwb: OK
+2026-12-16 02:41:19,498 [    INFO] [7/228] sub-RuOx/sub-RuOx_obj-1b0c2ro_ecephys.nwb: OK
+2026-12-16 02:41:19,677 [    INFO] [8/228] sub-RuOx/sub-RuOx_obj-esq006_ecephys.nwb: OK
+2026-12-16 02:41:21,291 [    INFO] [9/228] sub-RuOx/sub-RuOx_obj-lplclz_ecephys.nwb: OK
+2026-12-16 02:41:21,360 [    INFO] [10/228] sub-RuOx/sub-RuOx_obj-gwz7hd_ecephys.nwb: OK
+2026-12-16 02:41:21,743 [    INFO] [11/228] sub-RuOx/sub-RuOx_obj-shzbww_ecephys.nwb: OK
+2026-12-16 02:41:21,879 [    INFO] [12/228] sub-RuOx/sub-RuOx_obj-emsogx_ecephys.nwb: OK
+2026-12-16 02:41:22,000 [    INFO] [13/228] sub-RuOx/sub-RuOx_obj-on5exx_ecephys.nwb: OK
+2026-12-16 02:41:22,223 [    INFO] [14/228] sub-RuOx/sub-RuOx_obj-rz1j60_ecephys.nwb: OK
+2026-12-16 02:41:22,481 [    INFO] [15/228] sub-RuOx/sub-RuOx_obj-1dec91l_ecephys.nwb: OK
+2026-12-16 02:41:22,791 [    INFO] [16/228] sub-RuOx/sub-RuOx_obj-1wt2kkf_ecephys.nwb: OK
+2026-12-16 02:41:24,218 [    INFO] [17/228] sub-RuOx/sub-RuOx_obj-126gemd_ecephys.nwb: OK
+2026-12-16 02:41:24,520 [    INFO] [18/228] sub-RuOx/sub-RuOx_obj-hh964y_ecephys.nwb: OK
+2026-12-16 02:41:24,766 [    INFO] [19/228] sub-RuOx/sub-RuOx_obj-y0zaks_ecephys.nwb: OK
+2026-12-16 02:41:24,968 [    INFO] [20/228] sub-RuOx/sub-RuOx_obj-1rp2m6l_ecephys.nwb: OK
+2026-12-16 02:41:25,043 [    INFO] [21/228] sub-RuOx/sub-RuOx_obj-ldf584_ecephys.nwb: OK
+2026-12-16 02:41:25,315 [    INFO] [22/228] sub-RuOx/sub-RuOx_obj-1mf00ge_ecephys.nwb: OK
+2026-12-16 02:41:25,468 [    INFO] [23/228] sub-RuOx/sub-RuOx_obj-1krbh9g_ecephys.nwb: OK
+2026-12-16 02:41:25,989 [    INFO] [24/228] sub-RuOx/sub-RuOx_obj-s4thgn_ecephys.nwb: OK
+2026-12-16 02:41:27,197 [    INFO] [25/228] sub-RuOx/sub-RuOx_obj-1f6arkf_ecephys.nwb: OK
+2026-12-16 02:41:27,519 [    INFO] [26/228] sub-RuOx/sub-RuOx_obj-u77mrq_ecephys.nwb: OK
+2026-12-16 02:41:27,746 [    INFO] [27/228] sub-RuOx/sub-RuOx_obj-8hpvdc_ecephys.nwb: OK
+2026-12-16 02:41:27,911 [    INFO] [28/228] sub-RuOx/sub-RuOx_obj-c9vujr_ecephys.nwb: OK
+2026-12-16 02:41:28,070 [    INFO] [29/228] sub-RuOx/sub-RuOx_obj-1fwsi2g_ecephys.nwb: OK
+2026-12-16 02:41:28,448 [    INFO] [30/228] sub-RuOx/sub-RuOx_obj-1s3e1d6_ecephys.nwb: OK
+2026-12-16 02:41:28,590 [    INFO] [31/228] sub-RuOx/sub-RuOx_obj-1tz5t9y_ecephys.nwb: OK
+2026-12-16 02:41:29,053 [    INFO] [32/228] sub-RuOx/sub-RuOx_obj-qc7xbo_ecephys.nwb: OK
+2026-12-16 02:41:30,233 [    INFO] [33/228] sub-RuOx/sub-RuOx_obj-q30aso_ecephys.nwb: OK
+2026-12-16 02:41:30,626 [    INFO] [34/228] sub-RuOx/sub-RuOx_obj-7eidtr_ecephys.nwb: OK
+2026-12-16 02:41:30,796 [    INFO] [35/228] sub-RuOx/sub-RuOx_obj-rkz1t7_ecephys.nwb: OK
+2026-12-16 02:41:30,950 [    INFO] [36/228] sub-RuOx/sub-RuOx_obj-msmdit_ecephys.nwb: OK
+2026-12-16 02:41:31,227 [    INFO] [37/228] sub-RuOx/sub-RuOx_obj-1qiksev_ecephys.nwb: OK
+2026-12-16 02:41:31,419 [    INFO] [38/228] sub-RuOx/sub-RuOx_obj-1nkyyk1_ecephys.nwb: OK
+2026-12-16 02:41:31,661 [    INFO] [39/228] sub-RuOx/sub-RuOx_obj-ltlpxj_ecephys.nwb: OK
+2026-12-16 02:41:32,055 [    INFO] [40/228] sub-RuOx/sub-RuOx_obj-12wxosu_ecephys.nwb: OK
+2026-12-16 02:41:33,405 [    INFO] [41/228] sub-RuOx/sub-RuOx_obj-y79mkx_ecephys.nwb: OK
+2026-12-16 02:41:33,543 [    INFO] [42/228] sub-RuOx/sub-RuOx_obj-1turh6t_ecephys.nwb: OK
+2026-12-16 02:41:33,838 [    INFO] [43/228] sub-RuOx/sub-RuOx_obj-k89anw_ecephys.nwb: OK
+2026-12-16 02:41:33,856 [    INFO] [44/228] sub-RuOx/sub-RuOx_obj-1x8jyya_ecephys.nwb: OK
+2026-12-16 02:41:34,185 [    INFO] [45/228] sub-RuOx/sub-RuOx_obj-1wpnuce_ecephys.nwb: OK
+2026-12-16 02:41:34,293 [    INFO] [46/228] sub-RuOx/sub-RuOx_obj-5fu10w_ecephys.nwb: OK
+2026-12-16 02:41:34,783 [    INFO] [47/228] sub-RuOx/sub-RuOx_obj-1786r7j_ecephys.nwb: OK
+2026-12-16 02:41:35,160 [    INFO] [48/228] sub-RuOx/sub-RuOx_obj-scqduh_ecephys.nwb: OK
+2026-12-16 02:41:36,441 [    INFO] [49/228] sub-RuOx/sub-RuOx_obj-281mpl_ecephys.nwb: OK
+2026-12-16 02:41:36,486 [    INFO] [50/228] sub-RuOx/sub-RuOx_obj-t3x4jn_ecephys.nwb: OK
+2026-12-16 02:41:36,827 [    INFO] [51/228] sub-RuOx/sub-RuOx_ecephys.nwb: OK
+2026-12-16 02:41:37,057 [    INFO] [52/228] sub-RuOx/sub-RuOx_obj-w3qlfe_ecephys.nwb: OK
+2026-12-16 02:41:37,250 [    INFO] [53/228] sub-RuOx/sub-RuOx_obj-1d27524_ecephys.nwb: OK
+2026-12-16 02:41:37,442 [    INFO] [54/228] sub-RuOx/sub-RuOx_obj-b9ezsh_ecephys.nwb: OK
+2026-12-16 02:41:37,803 [    INFO] [55/228] sub-RuOx/sub-RuOx_obj-o81f7r_ecephys.nwb: OK
+2026-12-16 02:41:38,156 [    INFO] [56/228] sub-RuOx/sub-RuOx_obj-b8s8dr_ecephys.nwb: OK
+2026-12-16 02:41:39,489 [    INFO] [57/228] sub-RuOx/sub-RuOx_obj-ryv1fc_ecephys.nwb: OK
+2026-12-16 02:41:39,565 [    INFO] [58/228] sub-RuOx/sub-RuOx_obj-lvds5u_ecephys.nwb: OK
+2026-12-16 02:41:39,793 [    INFO] [59/228] sub-RuOx/sub-RuOx_obj-yever0_ecephys.nwb: OK
+2026-12-16 02:41:40,015 [    INFO] [60/228] sub-RuOx/sub-RuOx_obj-1sok63j_ecephys.nwb: OK
+2026-12-16 02:41:40,190 [    INFO] [61/228] sub-RuOx/sub-RuOx_obj-f5pqvf_ecephys.nwb: OK
+2026-12-16 02:41:40,437 [    INFO] [62/228] sub-RuOx/sub-RuOx_obj-1s1klt4_ecephys.nwb: OK
+2026-12-16 02:41:40,946 [    INFO] [63/228] sub-RuOx/sub-RuOx_obj-1g6xsjc_ecephys.nwb: OK
+2026-12-16 02:41:41,219 [    INFO] [64/228] sub-RuOx/sub-RuOx_obj-izvb5q_ecephys.nwb: OK
+2026-12-16 02:41:42,455 [    INFO] [65/228] sub-RuOx/sub-RuOx_obj-1gbx6uv_ecephys.nwb: OK
+2026-12-16 02:41:42,633 [    INFO] [66/228] sub-RuOx/sub-RuOx_obj-1299izi_ecephys.nwb: OK
+2026-12-16 02:41:42,743 [    INFO] [67/228] sub-RuOx/sub-RuOx_obj-hj2927_ecephys.nwb: OK
+2026-12-16 02:41:43,065 [    INFO] [68/228] sub-RuOx/sub-RuOx_obj-ucfbtz_ecephys.nwb: OK
+2026-12-16 02:41:43,152 [    INFO] [69/228] sub-RuOx/sub-RuOx_obj-1bynq48_ecephys.nwb: OK
+2026-12-16 02:41:43,430 [    INFO] [70/228] sub-RuOx/sub-RuOx_obj-h8mknj_ecephys.nwb: OK
+2026-12-16 02:41:43,940 [    INFO] [71/228] sub-RuOx/sub-RuOx_obj-1i38zih_ecephys.nwb: OK
+2026-12-16 02:41:44,494 [    INFO] [72/228] sub-RuOx/sub-RuOx_obj-18irtka_ecephys.nwb: OK
+2026-12-16 02:41:45,489 [    INFO] [73/228] sub-RuOx/sub-RuOx_obj-129zqti_ecephys.nwb: OK
+2026-12-16 02:41:45,720 [    INFO] [74/228] sub-RuOx/sub-RuOx_obj-180riaw_ecephys.nwb: OK
+2026-12-16 02:41:45,880 [    INFO] [75/228] sub-RuOx/sub-RuOx_obj-1jid5hg_ecephys.nwb: OK
+2026-12-16 02:41:46,019 [    INFO] [76/228] sub-RuOx/sub-RuOx_obj-ngj8cx_ecephys.nwb: OK
+2026-12-16 02:41:46,216 [    INFO] [77/228] sub-RuOx/sub-RuOx_obj-qmektw_ecephys.nwb: OK
+2026-12-16 02:41:46,419 [    INFO] [78/228] sub-RuOx/sub-RuOx_obj-ylibh7_ecephys.nwb: OK
+2026-12-16 02:41:47,030 [    INFO] [79/228] sub-RuOx/sub-RuOx_obj-qlhzn0_ecephys.nwb: OK
+2026-12-16 02:41:47,585 [    INFO] [80/228] sub-RuOx/sub-RuOx_obj-1vivbyy_ecephys.nwb: OK
+2026-12-16 02:41:48,499 [    INFO] [81/228] sub-RuOx/sub-RuOx_obj-rwnh90_ecephys.nwb: OK
+2026-12-16 02:41:48,896 [    INFO] [82/228] sub-RuOx/sub-RuOx_obj-1lzrwn2_ecephys.nwb: OK
+2026-12-16 02:41:49,044 [    INFO] [83/228] sub-RuOx/sub-RuOx_obj-yoetsp_ecephys.nwb: OK
+2026-12-16 02:41:49,207 [    INFO] [84/228] sub-RuOx/sub-RuOx_obj-tz6jw7_ecephys.nwb: OK
+2026-12-16 02:41:49,214 [    INFO] [85/228] sub-RuOx/sub-RuOx_obj-ietdj3_ecephys.nwb: OK
+2026-12-16 02:41:49,575 [    INFO] [86/228] sub-RuOx/sub-RuOx_obj-12631pg_ecephys.nwb: OK
+2026-12-16 02:41:50,213 [    INFO] [87/228] sub-RuOx/sub-RuOx_obj-12xtnh_ecephys.nwb: OK
+2026-12-16 02:41:50,696 [    INFO] [88/228] sub-RuOx/sub-RuOx_obj-wrj9o_ecephys.nwb: OK
+2026-12-16 02:41:51,502 [    INFO] [89/228] sub-RuOx/sub-RuOx_obj-jqe3x8_ecephys.nwb: OK
+2026-12-16 02:41:51,953 [    INFO] [90/228] sub-RuOx/sub-RuOx_obj-xhqsd5_ecephys.nwb: OK
+2026-12-16 02:41:52,100 [    INFO] [91/228] sub-RuOx/sub-RuOx_obj-1abatq2_ecephys.nwb: OK
+2026-12-16 02:41:52,328 [    INFO] [92/228] sub-RuOx/sub-RuOx_obj-176kou7_ecephys.nwb: OK
+2026-12-16 02:41:52,601 [    INFO] [93/228] sub-RuOx/sub-RuOx_obj-3f226t_ecephys.nwb: OK
+2026-12-16 02:41:52,655 [    INFO] [94/228] sub-RuOx/sub-RuOx_obj-rttnc8_ecephys.nwb: OK
+2026-12-16 02:41:53,308 [    INFO] [95/228] sub-RuOx/sub-RuOx_obj-1cgrk56_ecephys.nwb: OK
+2026-12-16 02:41:53,844 [    INFO] [96/228] sub-RuOx/sub-RuOx_obj-au75ur_ecephys.nwb: OK
+2026-12-16 02:41:54,839 [    INFO] [97/228] sub-RuOx/sub-RuOx_obj-iqyjfk_ecephys.nwb: OK
+2026-12-16 02:41:55,337 [    INFO] [98/228] sub-RuOx/sub-RuOx_obj-fozpbj_ecephys.nwb: OK
+2026-12-16 02:41:55,417 [    INFO] [99/228] sub-RuOx/sub-RuOx_obj-1wunt9f_ecephys.nwb: OK
+2026-12-16 02:41:55,685 [    INFO] [100/228] sub-RuOx/sub-RuOx_obj-191tclc_ecephys.nwb: OK
+2026-12-16 02:41:56,004 [    INFO] [101/228] sub-RuOx/sub-RuOx_obj-1dzk1ru_ecephys.nwb: OK
+2026-12-16 02:41:56,027 [    INFO] [102/228] sub-RuOx/sub-RuOx_obj-11z9vc8_ecephys.nwb: OK
+2026-12-16 02:41:56,625 [    INFO] [103/228] sub-RuOx/sub-RuOx_obj-15lv5w9_ecephys.nwb: OK
+2026-12-16 02:41:57,318 [    INFO] [104/228] sub-RuOx/sub-RuOx_obj-16vplkl_ecephys.nwb: OK
+2026-12-16 02:41:57,898 [    INFO] [105/228] sub-RuOx/sub-RuOx_obj-1ni8h6s_ecephys.nwb: OK
+2026-12-16 02:41:58,235 [    INFO] [106/228] sub-RuOx/sub-RuOx_obj-dsvu71_ecephys.nwb: OK
+2026-12-16 02:41:58,547 [    INFO] [107/228] sub-RuOx/sub-RuOx_obj-15zpxcx_ecephys.nwb: OK
+2026-12-16 02:41:58,714 [    INFO] [108/228] sub-RuOx/sub-RuOx_obj-10891pg_ecephys.nwb: OK
+2026-12-16 02:41:58,916 [    INFO] [109/228] sub-RuOx/sub-RuOx_obj-cnsh2l_ecephys.nwb: OK
+2026-12-16 02:41:59,095 [    INFO] [110/228] sub-RuOx/sub-RuOx_obj-rm0f3h_ecephys.nwb: OK
+2026-12-16 02:41:59,533 [    INFO] [111/228] sub-RuOx/sub-RuOx_obj-w3qhxz_ecephys.nwb: OK
+2026-12-16 02:42:00,282 [    INFO] [112/228] sub-RuOx/sub-RuOx_obj-1x98mki_ecephys.nwb: OK
+2026-12-16 02:42:00,902 [    INFO] [113/228] sub-RuOx/sub-RuOx_obj-e6qlba_ecephys.nwb: OK
+2026-12-16 02:42:01,341 [    INFO] [114/228] sub-RuOx/sub-RuOx_obj-zx0460_ecephys.nwb: OK
+2026-12-16 02:42:01,595 [    INFO] [115/228] sub-RuOx/sub-RuOx_obj-1tpok9x_ecephys.nwb: OK
+2026-12-16 02:42:01,677 [    INFO] [116/228] sub-RuOx/sub-RuOx_obj-t4d093_ecephys.nwb: OK
+2026-12-16 02:42:01,885 [    INFO] [117/228] sub-RuOx/sub-RuOx_obj-39wla1_ecephys.nwb: OK
+2026-12-16 02:42:02,096 [    INFO] [118/228] sub-RuOx/sub-RuOx_obj-jxnr86_ecephys.nwb: OK
+2026-12-16 02:42:02,558 [    INFO] [119/228] sub-RuOx/sub-RuOx_obj-sc8jmh_ecephys.nwb: OK
+2026-12-16 02:42:03,250 [    INFO] [120/228] sub-RuOx/sub-RuOx_obj-1d19vhx_ecephys.nwb: OK
+2026-12-16 02:42:03,892 [    INFO] [121/228] sub-RuOx/sub-RuOx_obj-srpatg_ecephys.nwb: OK
+2026-12-16 02:42:04,280 [    INFO] [122/228] sub-RuOx/sub-RuOx_obj-lgv05h_ecephys.nwb: OK
+2026-12-16 02:42:04,681 [    INFO] [123/228] sub-RuOx/sub-RuOx_obj-35ppqo_ecephys.nwb: OK
+2026-12-16 02:42:04,832 [    INFO] [124/228] sub-RuOx/sub-RuOx_obj-1ip2lmq_ecephys.nwb: OK
+2026-12-16 02:42:04,946 [    INFO] [125/228] sub-RuOx/sub-RuOx_obj-ogwz6t_ecephys.nwb: OK
+2026-12-16 02:42:05,159 [    INFO] [126/228] sub-RuOx/sub-RuOx_obj-1n4teum_ecephys.nwb: OK
+2026-12-16 02:42:05,472 [    INFO] [127/228] sub-RuOx/sub-RuOx_obj-sgi1an_ecephys.nwb: OK
+2026-12-16 02:42:06,340 [    INFO] [128/228] sub-RuOx/sub-RuOx_obj-1vtdexs_ecephys.nwb: OK
+2026-12-16 02:42:06,815 [    INFO] [129/228] sub-RuOx/sub-RuOx_obj-4pgyft_ecephys.nwb: OK
+2026-12-16 02:42:07,280 [    INFO] [130/228] sub-RuOx/sub-RuOx_obj-1ingzdu_ecephys.nwb: OK
+2026-12-16 02:42:07,760 [    INFO] [131/228] sub-RuOx/sub-RuOx_obj-zsrwv5_ecephys.nwb: OK
+2026-12-16 02:42:07,893 [    INFO] [132/228] sub-RuOx/sub-RuOx_obj-sbvru9_ecephys.nwb: OK
+2026-12-16 02:42:08,112 [    INFO] [133/228] sub-RuOx/sub-RuOx_obj-1qnaiak_ecephys.nwb: OK
+2026-12-16 02:42:08,302 [    INFO] [134/228] sub-RuOx/sub-RuOx_obj-1p45l8b_ecephys.nwb: OK
+2026-12-16 02:42:08,551 [    INFO] [135/228] sub-RuOx/sub-RuOx_obj-4zrw10_ecephys.nwb: OK
+2026-12-16 02:42:09,415 [    INFO] [136/228] sub-RuOx/sub-RuOx_obj-1wyibex_ecephys.nwb: OK
+2026-12-16 02:42:09,908 [    INFO] [137/228] sub-RuOx/sub-RuOx_obj-lqghau_ecephys.nwb: OK
+2026-12-16 02:42:10,219 [    INFO] [138/228] sub-RuOx/sub-RuOx_obj-1m8mexe_ecephys.nwb: OK
+2026-12-16 02:42:10,617 [    INFO] [139/228] sub-RuOx/sub-RuOx_obj-1ojzlf6_ecephys.nwb: OK
+2026-12-16 02:42:10,706 [    INFO] [140/228] sub-RuOx/sub-RuOx_obj-18dxf3q_ecephys.nwb: OK
+2026-12-16 02:42:11,148 [    INFO] [141/228] sub-RuOx/sub-RuOx_obj-12brtpd_ecephys.nwb: OK
+2026-12-16 02:42:11,364 [    INFO] [142/228] sub-RuOx/sub-RuOx_obj-1u9kyv6_ecephys.nwb: OK
+2026-12-16 02:42:11,705 [    INFO] [143/228] sub-RuOx/sub-RuOx_obj-13nkc2r_ecephys.nwb: OK
+2026-12-16 02:42:12,426 [    INFO] [144/228] sub-RuOx/sub-RuOx_obj-132ecr9_ecephys.nwb: OK
+2026-12-16 02:42:12,875 [    INFO] [145/228] sub-RuOx/sub-RuOx_obj-878anx_ecephys.nwb: OK
+2026-12-16 02:42:13,239 [    INFO] [146/228] sub-RuOx/sub-RuOx_obj-f43wpb_ecephys.nwb: OK
+2026-12-16 02:42:13,618 [    INFO] [147/228] sub-RuOx/sub-RuOx_obj-hfqqwy_ecephys.nwb: OK
+2026-12-16 02:42:13,846 [    INFO] [148/228] sub-RuOx/sub-RuOx_obj-l0sebh_ecephys.nwb: OK
+2026-12-16 02:42:14,166 [    INFO] [149/228] sub-RuOx/sub-RuOx_obj-gan4pb_ecephys.nwb: OK
+2026-12-16 02:42:14,270 [    INFO] [150/228] sub-RuOx/sub-RuOx_obj-1mafwxc_ecephys.nwb: OK
+2026-12-16 02:42:14,708 [    INFO] [151/228] sub-RuOx/sub-RuOx_obj-12qhguo_ecephys.nwb: OK
+2026-12-16 02:42:15,496 [    INFO] [152/228] sub-RuOx/sub-RuOx_obj-4y9k3_ecephys.nwb: OK
+2026-12-16 02:42:15,882 [    INFO] [153/228] sub-RuOx/sub-RuOx_obj-1cm37sn_ecephys.nwb: OK
+2026-12-16 02:42:16,276 [    INFO] [154/228] sub-RuOx/sub-RuOx_obj-1ok2ud_ecephys.nwb: OK
+2026-12-16 02:42:16,595 [    INFO] [155/228] sub-RuOx/sub-RuOx_obj-w6ib1u_ecephys.nwb: OK
+2026-12-16 02:42:16,945 [    INFO] [156/228] sub-RuOx/sub-RuOx_obj-1wn7l3_ecephys.nwb: OK
+2026-12-16 02:42:17,290 [    INFO] [157/228] sub-RuOx/sub-RuOx_obj-pevyvd_ecephys.nwb: OK
+2026-12-16 02:42:17,453 [    INFO] [158/228] sub-RuOx/sub-RuOx_obj-b6z601_ecephys.nwb: OK
+2026-12-16 02:42:17,786 [    INFO] [159/228] sub-RuOx/sub-RuOx_obj-bdau0y_ecephys.nwb: OK
+2026-12-16 02:42:18,562 [    INFO] [160/228] sub-RuOx/sub-RuOx_obj-l6os0j_ecephys.nwb: OK
+2026-12-16 02:42:19,008 [    INFO] [161/228] sub-RuOx/sub-RuOx_obj-111x3wv_ecephys.nwb: OK
+2026-12-16 02:42:19,292 [    INFO] [162/228] sub-RuOx/sub-RuOx_obj-1an2112_ecephys.nwb: OK
+2026-12-16 02:42:19,708 [    INFO] [163/228] sub-RuOx/sub-RuOx_obj-7z88xc_ecephys.nwb: OK
+2026-12-16 02:42:19,885 [    INFO] [164/228] sub-RuOx/sub-RuOx_obj-17e9z3d_ecephys.nwb: OK
+2026-12-16 02:42:20,302 [    INFO] [165/228] sub-RuOx/sub-RuOx_obj-1oiku20_ecephys.nwb: OK
+2026-12-16 02:42:20,562 [    INFO] [166/228] sub-RuOx/sub-RuOx_obj-38ejpl_ecephys.nwb: OK
+2026-12-16 02:42:20,835 [    INFO] [167/228] sub-RuOx/sub-RuOx_obj-1hw5d80_ecephys.nwb: OK
+2026-12-16 02:42:21,490 [    INFO] [168/228] sub-RuOx/sub-RuOx_obj-2rvhmu_ecephys.nwb: OK
+2026-12-16 02:42:21,972 [    INFO] [169/228] sub-RuOx/sub-RuOx_obj-1qxdmog_ecephys.nwb: OK
+2026-12-16 02:42:22,210 [    INFO] [170/228] sub-RuOx/sub-RuOx_obj-11sc3za_ecephys.nwb: OK
+2026-12-16 02:42:22,743 [    INFO] [171/228] sub-RuOx/sub-RuOx_obj-3pfoo4_ecephys.nwb: OK
+2026-12-16 02:42:22,898 [    INFO] [172/228] sub-RuOx/sub-RuOx_obj-iq1gs9_ecephys.nwb: OK
+2026-12-16 02:42:23,200 [    INFO] [173/228] sub-RuOx/sub-RuOx_obj-1h451tq_ecephys.nwb: OK
+2026-12-16 02:42:23,536 [    INFO] [174/228] sub-RuOx/sub-RuOx_obj-1bmsik6_ecephys.nwb: OK
+2026-12-16 02:42:24,025 [    INFO] [175/228] sub-RuOx/sub-RuOx_obj-16kkywp_ecephys.nwb: OK
+2026-12-16 02:42:24,344 [    INFO] [176/228] sub-RuOx/sub-RuOx_obj-f7gqq5_ecephys.nwb: OK
+2026-12-16 02:42:24,941 [    INFO] [177/228] sub-RuOx/sub-RuOx_obj-1hrjpiw_ecephys.nwb: OK
+2026-12-16 02:42:25,362 [    INFO] [178/228] sub-RuOx/sub-RuOx_obj-tf4gpm_ecephys.nwb: OK
+2026-12-16 02:42:25,642 [    INFO] [179/228] sub-RuOx/sub-RuOx_obj-1hdp6bg_ecephys.nwb: OK
+2026-12-16 02:42:25,971 [    INFO] [180/228] sub-RuOx/sub-RuOx_obj-1dj86x3_ecephys.nwb: OK
+2026-12-16 02:42:26,320 [    INFO] [181/228] sub-RuOx/sub-RuOx_obj-6pffqt_ecephys.nwb: OK
+2026-12-16 02:42:26,512 [    INFO] [182/228] sub-RuOx/sub-RuOx_obj-1nw3dfh_ecephys.nwb: OK
+2026-12-16 02:42:27,096 [    INFO] [183/228] sub-RuOx/sub-RuOx_obj-1qtm7if_ecephys.nwb: OK
+2026-12-16 02:42:27,327 [    INFO] [184/228] sub-RuOx/sub-RuOx_obj-1cv6mhx_ecephys.nwb: OK
+2026-12-16 02:42:27,848 [    INFO] [185/228] sub-RuOx/sub-RuOx_obj-8xc7tn_ecephys.nwb: OK
+2026-12-16 02:42:28,473 [    INFO] [186/228] sub-RuOx/sub-RuOx_obj-1k8036q_ecephys.nwb: OK
+2026-12-16 02:42:28,707 [    INFO] [187/228] sub-RuOx/sub-RuOx_obj-1nnj5of_ecephys.nwb: OK
+2026-12-16 02:42:28,997 [    INFO] [188/228] sub-RuOx/sub-RuOx_obj-1p6y7xr_ecephys.nwb: OK
+2026-12-16 02:42:29,463 [    INFO] [189/228] sub-RuOx/sub-RuOx_obj-glf7mo_ecephys.nwb: OK
+2026-12-16 02:42:29,744 [    INFO] [190/228] sub-RuOx/sub-RuOx_obj-v3g6ia_ecephys.nwb: OK
+2026-12-16 02:42:30,066 [    INFO] [191/228] sub-RuOx/sub-RuOx_obj-57wh23_ecephys.nwb: OK
+2026-12-16 02:42:30,470 [    INFO] [192/228] sub-RuOx/sub-RuOx_obj-1tb0zrj_ecephys.nwb: OK
+2026-12-16 02:42:30,992 [    INFO] [193/228] sub-RuOx/sub-RuOx_obj-1nnmf9_ecephys.nwb: OK
+2026-12-16 02:42:31,459 [    INFO] [194/228] sub-RuOx/sub-RuOx_obj-1tfn9lt_ecephys.nwb: OK
+2026-12-16 02:42:31,756 [    INFO] [195/228] sub-RuOx/sub-RuOx_obj-rai8pl_ecephys.nwb: OK
+2026-12-16 02:42:31,952 [    INFO] [196/228] sub-RuOx/sub-RuOx_obj-95fz4a_ecephys.nwb: OK
+2026-12-16 02:42:32,456 [    INFO] [197/228] sub-RuOx/sub-RuOx_obj-eyn39u_ecephys.nwb: OK
+2026-12-16 02:42:32,815 [    INFO] [198/228] sub-RuOx/sub-RuOx_obj-q66k39_ecephys.nwb: OK
+2026-12-16 02:42:33,063 [    INFO] [199/228] sub-RuOx/sub-RuOx_obj-10u3az4_ecephys.nwb: OK
+2026-12-16 02:42:33,617 [    INFO] [200/228] sub-RuOx/sub-RuOx_obj-75mei6_ecephys.nwb: OK
+2026-12-16 02:42:34,053 [    INFO] [201/228] sub-RuOx/sub-RuOx_obj-1d2fyoq_ecephys.nwb: OK
+2026-12-16 02:42:34,591 [    INFO] [202/228] sub-RuOx/sub-RuOx_obj-11rrcn3_ecephys.nwb: OK
+2026-12-16 02:42:34,755 [    INFO] [203/228] sub-RuOx/sub-RuOx_obj-87oyc2_ecephys.nwb: OK
+2026-12-16 02:42:35,101 [    INFO] [204/228] sub-RuOx/sub-RuOx_obj-byi2tl_ecephys.nwb: OK
+2026-12-16 02:42:35,375 [    INFO] [205/228] sub-RuOx/sub-RuOx_obj-7n7pts_ecephys.nwb: OK
+2026-12-16 02:42:35,886 [    INFO] [206/228] sub-RuOx/sub-RuOx_obj-1n22ut5_ecephys.nwb: OK
+2026-12-16 02:42:36,076 [    INFO] [207/228] sub-RuOx/sub-RuOx_obj-hpzeez_ecephys.nwb: OK
+2026-12-16 02:42:36,785 [    INFO] [208/228] sub-RuOx/sub-RuOx_obj-hsyoi2_ecephys.nwb: OK
+2026-12-16 02:42:37,108 [    INFO] [209/228] sub-RuOx/sub-RuOx_obj-cmq174_ecephys.nwb: OK
+2026-12-16 02:42:37,629 [    INFO] [210/228] sub-RuOx/sub-RuOx_obj-c1bqau_ecephys.nwb: OK
+2026-12-16 02:42:37,722 [    INFO] [211/228] sub-RuOx/sub-RuOx_obj-wouo2z_ecephys.nwb: OK
+2026-12-16 02:42:38,188 [    INFO] [212/228] sub-RuOx/sub-RuOx_obj-gg37fv_ecephys.nwb: OK
+2026-12-16 02:42:38,321 [    INFO] [213/228] sub-RuOx/sub-RuOx_obj-187p2a4_ecephys.nwb: OK
+2026-12-16 02:42:38,989 [    INFO] [214/228] sub-RuOx/sub-RuOx_obj-larlr8_ecephys.nwb: OK
+2026-12-16 02:42:39,148 [    INFO] [215/228] sub-RuOx/sub-RuOx_obj-1cbp6ub_ecephys.nwb: OK
+2026-12-16 02:42:39,687 [    INFO] [216/228] sub-AIROF/sub-AIROF_obj-578a6_ecephys.nwb: OK
+2026-12-16 02:42:40,091 [    INFO] [217/228] sub-AIROF/sub-AIROF_obj-u7ou1v_ecephys.nwb: OK
+2026-12-16 02:42:40,687 [    INFO] [218/228] sub-AIROF/sub-AIROF_obj-7z0i2i_ecephys.nwb: OK
+2026-12-16 02:42:40,708 [    INFO] [219/228] sub-AIROF/sub-AIROF_obj-1yoevrs_ecephys.nwb: OK
+2026-12-16 02:42:41,318 [    INFO] [220/228] sub-AIROF/sub-AIROF_obj-o40thn_ecephys.nwb: OK
+2026-12-16 02:42:41,731 [    INFO] [221/228] sub-AIROF/sub-AIROF_obj-122qg8l_ecephys.nwb: OK
+2026-12-16 02:42:41,997 [    INFO] [222/228] sub-AIROF/sub-AIROF_obj-lr1nqg_ecephys.nwb: OK
+2026-12-16 02:42:42,199 [    INFO] [223/228] sub-SIROF/sub-SIROF_obj-1q7tsgd_ecephys.nwb: OK
+2026-12-16 02:42:42,549 [    INFO] [224/228] sub-SIROF/sub-SIROF_obj-81qh22_ecephys.nwb: OK
+2026-12-16 02:42:43,139 [    INFO] [225/228] sub-SIROF/sub-SIROF_obj-lprsag_ecephys.nwb: OK
+2026-12-16 02:42:43,817 [    INFO] [226/228] sub-SIROF/sub-SIROF_obj-mwwvxg_ecephys.nwb: OK
+2026-12-16 02:42:43,923 [    INFO] [227/228] sub-SIROF/sub-SIROF_obj-11y4w1z_ecephys.nwb: OK
+2026-12-16 02:42:44,201 [    INFO] [228/228] sub-SIROF/sub-SIROF_obj-18mw32i_ecephys.nwb: OK
+2026-12-16 02:42:45,553 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 228
+By severity:
+  INFO: 228
+By validator:
+  dandi: 228
+By standard:
+  DANDI-LAYOUT: 228
+2026-12-16 02:42:45,554 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.41.02Z-4021.log
+2026-12-16 02:42:46,356 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.16-02.42.46Z-53951.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
